@@ -4,11 +4,13 @@
     {
       "domain": [
         "www.carpetpacific.com",
-        "sub.guga.sbs"
+        "sub.guga.sbs",
+        "d.tearemix.com"
       ],
       "domain_suffix": [
         "carpetpacific.com",
-        "guga.sbs"
+        "guga.sbs",
+        "d.tearemix.com"
       ]
     }
   ]
